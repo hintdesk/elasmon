@@ -10,13 +10,14 @@ import { TableModule } from '@openng/optimus-ui/table';
 import { IconFieldModule } from '@openng/optimus-ui/iconfield';
 import { InputIconModule } from '@openng/optimus-ui/inputicon';
 import { InputTextModule } from '@openng/optimus-ui/inputtext';
+import { TooltipModule } from '@openng/optimus-ui/tooltip';
 import { ShardService } from '../../services/shard.service';
 import { EsShard } from '../../entities/esShard';
 import { FormatBytesPipe } from '../../pipes/format-bytes.pipe';
 
 @Component({
   selector: 'shard',
-  imports: [ProgressSpinnerModule, DecimalPipe, TableModule, FormatBytesPipe, FormsModule, IconFieldModule, InputIconModule, InputTextModule],
+  imports: [ProgressSpinnerModule, DecimalPipe, TableModule, FormatBytesPipe, FormsModule, IconFieldModule, InputIconModule, InputTextModule, TooltipModule],
   templateUrl: './shard.component.html',
   styleUrl: './shard.component.css',
 })
