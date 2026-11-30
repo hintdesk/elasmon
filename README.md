@@ -50,13 +50,15 @@ ElasMon is a standalone desktop application for real-time Elasticsearch monitori
 
 ## Tech Stack
 
-- Frontend: Angular 21, Optimus-UI, Tailwind CSS 4
+- Frontend: Angular 22, Optimus-UI 2, Tailwind CSS 4
 - Desktop: Electron 39
-- Language: TypeScript
+- Language: TypeScript 6
 
 ## Installation
 
 ### Build From Source
+
+Requires Node.js `^22.22.3`, `^24.15.0`, or `>=26.0.0`.
 
 ```bash
 git clone https://github.com/hintdesk/elasmon.git
