@@ -68,7 +68,8 @@
                         </div>
                     </th>
 
-                    <th pSortableColumn="HeapMaxInBytes">
+                    <th pSortableColumn="HeapMaxInBytes"
+                        pTooltip="Heap size of the node; should be less than 32 GB" tooltipPosition="top">
                         <div class="flex items-center gap-2">
                             Heap GB
                             <p-sortIcon field="HeapMaxInBytes" />
@@ -124,7 +125,9 @@
                     <td [class]="node.ShardsPerGBHeap >= 20 ? 'text-red-500 font-bold' : ''">{{ node.ShardsPerGBHeap ?
                         (node.ShardsPerGBHeap | number:'1.2-2') : '' }}</td>
                     <td>{{ node.Uptime | msToDaysHours }}</td>
-                    <td>{{ node.HeapMaxInBytes | formatBytes }}</td>
+                    <td [class]="node.HeapMaxInBytes >= 32 * 1024 * 1024 * 1024 ? 'text-red-500 font-bold' : ''">
+                        {{ node.HeapMaxInBytes | formatBytes }}
+                    </td>
                     <td>{{ node.MemTotalInBytes | formatBytes }}</td>
                     <td>{{ node.IndexingRate != null ? (node.IndexingRate | number:'1.0-0') : '' }}</td>
                     <td>{{ node.SearchRate != null ? (node.SearchRate | number:'1.0-0') : '' }}</td>
